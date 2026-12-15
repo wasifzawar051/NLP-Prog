@@ -1,0 +1,40 @@
+{
+  "selected_model": "Linear SVM (calibrated)",
+  "classes": [
+    "business",
+    "entertainment",
+    "politics",
+    "sport",
+    "tech"
+  ],
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "max_features": 20000
+  },
+  "best_params": {
+    "estimator__C": 5
+  },
+  "test_size": 288,
+  "train_size": 1152,
+  "metrics": {
+    "Accuracy": 0.9792,
+    "Precision (macro)": 0.9786,
+    "Recall (macro)": 0.9788,
+    "F1 (macro)": 0.9782,
+    "F1 (weighted)": 0.9793
+  },
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "3.0.5",
+    "joblib": "1.6.0"
+  }
+}
